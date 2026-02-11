@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Data / artifacts (à adapter)
+data/
+datasets/
+*.csv
+*.parquet
+*.feather
+
+# ML / tracking
+mlruns/
+artifacts/
+models/
+*.pkl
+*.joblib
+*.h5
+
+# Reports / exports
+*.pdf
+*.zip
